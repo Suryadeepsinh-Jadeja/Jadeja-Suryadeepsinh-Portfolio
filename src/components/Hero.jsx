@@ -19,7 +19,7 @@ export default function Hero() {
     <header className="mx-auto flex max-w-3xl flex-col items-start gap-4 px-6 pt-24 pb-12">
       <div className="h-16 w-16 overflow-hidden rounded-full border border-space-border bg-space-card">
         <img
-          src="/avatar.jpg"
+          src="/myphoto.jpeg"
           alt={profile.name}
           className="h-full w-full object-cover"
           onError={(e) => {
