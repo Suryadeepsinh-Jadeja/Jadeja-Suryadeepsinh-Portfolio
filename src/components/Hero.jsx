@@ -17,7 +17,7 @@ function SocialLink({ href, label }) {
 export default function Hero() {
   return (
     <header className="mx-auto flex max-w-3xl flex-col items-start gap-4 px-6 pt-24 pb-12">
-      <div className="h-16 w-16 overflow-hidden rounded-full border border-space-border bg-space-card">
+      <div className="h-36 w-36 overflow-hidden rounded-full border border-space-border bg-space-card">
         <img
           src="/myphoto.jpeg"
           alt={profile.name}
@@ -27,7 +27,7 @@ export default function Hero() {
           }}
         />
       </div>
-      <h1 className="text-2xl font-semibold text-white">{profile.name}</h1>
+      <h1 className="text-4xl font-semibold text-white">{profile.name}</h1>
       <p className="max-w-xl text-space-muted">
         {profile.bio}
       </p>
